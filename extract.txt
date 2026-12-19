@@ -1,0 +1,26 @@
+GA6 Revenue Extraction
+
+Method:
+1. Open authenticated GA6 chart.
+2. Read assignment ID from chart page.
+3. Select each available week.
+4. Click each date button.
+5. Read the exact-value PNG from #tooltip img.
+6. Decode PNG using Pillow.
+7. Apply EasyOCR to multiple resized variants.
+8. Compare OCR readings.
+9. Validate all 12 revenue values.
+
+Extracted values:
+D01: 91962 (OCR agreement: 100%)
+D02: 60999 (OCR agreement: 100%)
+D03: 82042 (OCR agreement: 100%)
+D04: 20314 (OCR agreement: 100%)
+D05: 71923 (OCR agreement: 100%)
+D06: 74456 (OCR agreement: 100%)
+D07: 52623 (OCR agreement: 100%)
+D08: 22946 (OCR agreement: 100%)
+D09: 55581 (OCR agreement: 100%)
+D10: 64216 (OCR agreement: 100%)
+D11: 64062 (OCR agreement: 100%)
+D12: 98024 (OCR agreement: 100%)
